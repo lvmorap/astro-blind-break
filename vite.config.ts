@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  base: '/BLIND-BREAK/',
+  base: '/astro-blind-break/',
   build: {
     outDir: 'dist',
     emptyOutDir: true,
